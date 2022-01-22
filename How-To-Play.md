@@ -31,3 +31,23 @@ If you have recieved a Lobby ID from a friend, you can go ahead and enter it int
 #### LAN game
 
 If a LAN game is hosted on your network, it should automatically appear after a few moments. You may need to refresh for it to show up. When you found the game that you want to join, just click the color that you want your player to be.
+
+## Controls
+
+Use A and D to move left and right, and use W to jump.
+
+Changing the FPS limiter increases the delay between frames. Move it all the way to the right to allow unlimited frames.
+
+Click "Back" to disconnect from the game.
+
+## Level Builder
+
+Click on the level area to use your tool.
+
+Change the level theme by clicking the radio button.
+
+Rename the level by changing the level name in the text box.
+
+Save a level to a file or load a level from a file by clicking the buttons.
+
+Change your tool by clicking the buttons in the toolbar. The default tool is the platform tool, for placing platforms. You can also place entities (boxes, enemies) or use the erase tool to remove entities or platforms.

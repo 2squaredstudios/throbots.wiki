@@ -2,7 +2,7 @@ Here you can find help for issues that are often encountered trying to play Plat
 
 ## Gameplay Issues
 
-### Help! My keystrokes aren't being registered/I keep moving when I release a key!
+### Help! My keystrokes aren't being registered / I keep moving when I release a key!
 
 - Make sure you have a good connection. If you don't, some keystokes may not get sent.
 

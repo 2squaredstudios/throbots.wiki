@@ -12,4 +12,4 @@ If you have Debian/Ubuntu or a Debian/Ubuntu-based Linux distro, you can also us
 
 ## The hard way (because you don't trust us)
 
-If you are uber-sceptcial about this project, by all means, build it yourself from source. You need NPM and NW.js for this. Just clone/download the repository, install dependencies with `npm install`, and copy the repo to the app.nw or package.nw folder in the NW.js binary folder.
+If you are uber-skeptical about this project, by all means, build it yourself from source. You need NPM and NW.js for this. Just clone/download the repository, install dependencies with `npm install`, and copy the repo to the app.nw or package.nw folder in the NW.js binary folder.

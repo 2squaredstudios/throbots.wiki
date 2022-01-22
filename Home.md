@@ -5,4 +5,4 @@ If you come across an issue not documented here, feel free to create an issue un
 
 [How To Play](test)
 
-[Common Issues](test)
+[Common Issues](Common-Issues)

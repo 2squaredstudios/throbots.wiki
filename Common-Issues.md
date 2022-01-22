@@ -1,5 +1,13 @@
 Here you can find help for issues that are often encountered trying to play Platformer, or setting up multiplayer.
 
+## Game Issues
+
+### Help! My keystrokes aren't being registered/I keep moving when I release a key!
+
+- Make sure you have a good connection. If you don't, some keystokes may not get sent.
+
+- Try turning down your FPS. A higher FPS sends more requests to the server, and if you send too many some of the keystokes may not be registered.
+
 ## Multiplayer Issues
 
 ### Help! My LAN game isn't being discovered!

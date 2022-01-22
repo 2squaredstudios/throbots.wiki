@@ -1,3 +1,5 @@
+[Home](Home)
+
 Here you can find help for issues that are often encountered trying to play Platformer, or setting up multiplayer.
 
 ## Gameplay Issues

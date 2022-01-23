@@ -8,7 +8,7 @@ Once it's downloaded, you just need to extract the .zip file and run the `throbo
 
 MacOS also has a special DMG installer if you download it from the Releases page. Just download the installer, run it, and drag the ThroBots icon to the Applications icon.
 
-If you have Debian/Ubuntu or a Debian/Ubuntu-based Linux distro, you can also use the .deb installer. If you have Linux but not Debian/Ubuntu, sorry, we don't have a package for you. You'll need to you the `.tar.gz`.
+If you have Debian/Ubuntu or a Debian/Ubuntu-based Linux distro, you can also use the .deb installer. If you have Linux but not Debian/Ubuntu, sorry, we don't have a package for you. You'll need to use the `.tar.gz`.
 
 ## The hard way (because you don't trust us)
 

@@ -33,10 +33,22 @@ If you have recieved a Lobby ID from a friend, you can go ahead and enter it int
 If a LAN game is hosted on your network, it should automatically appear after a few moments. You may need to refresh for it to show up. When you found the game that you want to join, just click the color that you want your player to be.
 
 ## Controls
+### Keyboard/Mouse
+- W - Jump
+- S - Crouch
+- A - Move left
+- D - Move right
+- Move mouse - Aim
+- Left click - Throw nearest entity
+### Wiimote
+- Up/B - Jump
+- Down - Crouch
+- Left - Move left
+- Right - Move right
+- Point remote - Aim
+- A - Throw nearest entity
 
-Use A and D to move left and right, and use W to jump.
-
-Changing the FPS limiter increases the delay between frames. Move it all the way to the right to allow unlimited frames.
+Changing the FPS limiter changed the delay between frames, and hence the performance. Move it all the way to the right to allow unlimited frames.
 
 Click "Back" to disconnect from the game.
 

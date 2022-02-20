@@ -62,4 +62,4 @@ Rename the level by changing the level name in the text box.
 
 Save a level to a file or load a level from a file by clicking the buttons.
 
-Change your tool by clicking the buttons in the toolbar. The default tool is the platform tool, for placing platforms. You can also place entities (boxes, enemies) or use the erase tool to remove entities or platforms.
+Change your tool by clicking the buttons in the toolbar. The default tool is the platform tool, for placing platforms. You can also place entities (boxes, enemies, anything that is affected by gravity and physics and can be thrown).

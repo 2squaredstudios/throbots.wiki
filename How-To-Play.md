@@ -48,7 +48,7 @@ If a LAN game is hosted on your network, it should automatically appear after a 
 - Point remote - Aim
 - A - Throw nearest entity
 
-Changing the FPS limiter changed the delay between frames, and hence the performance. Move it all the way to the right to allow unlimited frames.
+Changing the FPS limiter changes the delay between frames, and hence the performance. Move it all the way to the right to allow unlimited frames.
 
 Click "Back" to disconnect from the game.
 

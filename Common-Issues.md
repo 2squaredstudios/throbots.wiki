@@ -8,8 +8,6 @@ Here you can find help for issues that are often encountered trying to play Plat
 
 - Make sure you have a good connection. If you don't, some keystokes may not get sent.
 
-- ~~Try turning down your FPS. A higher FPS sends more requests to the server, and if you send too many some of the keystokes may not be registered.~~ Requests being sent are no longer affected by your FPS.
-
 ## Multiplayer Issues
 
 ### Help! My LAN game isn't being discovered!

@@ -40,13 +40,19 @@ If a LAN game is hosted on your network, it should automatically appear after a 
 - D - Move right
 - Move mouse - Aim
 - Left click - Throw nearest entity
-### Wiimote
-- Up/B - Jump
-- Down - Crouch
-- Left - Move left
-- Right - Move right
-- Point remote - Aim
-- A - Throw nearest entity
+- Escape - Disconnect
+- Enter (On death screen) - Respawn
+- F11 - Fullscreen
+- F3 - Show FPS
+### Xbox One Controller
+- A - Jump
+- B - Crouch
+- Left D-Pad - Move left
+- Right D-Pad - Move right
+- Start - Disconnect
+- A (On death screen) - Respawn
+- Right Bumper - Fullscreen
+- Left Bumper - Show FPS
 
 Changing the FPS limiter changes the delay between frames, and hence the performance. Move it all the way to the right to allow unlimited frames.
 

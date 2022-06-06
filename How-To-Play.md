@@ -1,12 +1,12 @@
 [Home](Home)
 
-Once you have downloaded and launched ThroBots, it's time to get into the game.
+Once you have downloaded and launched ThroBots, it's time to get into the game. Start by choosing your game mode.
 
-## Single Player
+## Campaign / Single Player
 
 To get into a single player game, just scroll to the level you want to play and click it.
 
-## Multiplayer
+## Online / Multiplayer
 
 You can play ThroBots with your friends and cooperate or fight!
 

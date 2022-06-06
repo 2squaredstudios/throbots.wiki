@@ -1,8 +1,14 @@
 [Home](Home)
 
-## Getting into the game
+Once you have downloaded and launched ThroBots, it's time to get into the game.
 
-Once you have downloaded and launched ThroBots, it's time to create or join a game.
+## Single Player
+
+To get into a single player game, just scroll to the level you want to play and click it.
+
+## Multiplayer
+
+You can play ThroBots with your friends and cooperate or fight!
 
 ### Create a game
 
@@ -12,13 +18,7 @@ Just click the Get Lobby ID button to create a new online game. To join it, copy
 
 #### LAN game
 
-If you want to play with others who are on the same network as you, you can create a LAN game. To do this, you'll need [Node.js](https://nodejs.org) installed.
-
-1. Open Terminal or Command Prompt
-1. `cd` to the game folder
-1. `cd package.nw` on Windows or Linux, or `cd Contents/Resources/app.nw` on MacOS
-1. `node server.js 25500 60 [worldfile]` where `[worldfile]` is the file name of the world that you want to play on
-1. Now follow "Join a game - LAN game" to get into the game
+If you want to play with others who are on the same network as you, you can create a LAN game. Do this by choosing a name, entering a world file that you want to play, and choosing a color.
 
 ### Join a game
 

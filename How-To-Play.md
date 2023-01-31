@@ -34,12 +34,13 @@ If a LAN game is hosted on your network, it should automatically appear after a 
 
 ## Controls
 ### Keyboard/Mouse
-- W - Jump
-- S - Crouch
-- A - Move left
-- D - Move right
+- W/Space/Up Arrow - Jump
+- S/Down Arrow - Crouch
+- A/Left Arrow - Move left
+- D/Right Arrow - Move right
+- E - Pick up/drop entity
 - Move mouse - Aim
-- Left click - Throw nearest entity
+- Left click - Throw nearest/held entity
 - Escape - Disconnect
 - Enter (On death screen) - Respawn
 - F11 - Fullscreen
@@ -49,14 +50,11 @@ If a LAN game is hosted on your network, it should automatically appear after a 
 - B - Crouch
 - Left D-Pad - Move left
 - Right D-Pad - Move right
+- X - Pick up/drop entity
 - Start - Disconnect
 - A (On death screen) - Respawn
 - Right Bumper - Fullscreen
 - Left Bumper - Show FPS
-
-Changing the FPS limiter changes the delay between frames, and hence the performance. Move it all the way to the right to allow unlimited frames.
-
-Click "Back" to disconnect from the game.
 
 ## Level Builder
 

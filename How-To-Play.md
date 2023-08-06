@@ -14,7 +14,7 @@ You can play ThroBots with your friends and cooperate or fight!
 
 #### Online game
 
-Just click the Get Lobby ID button to create a new online game. To join it, copy the Lobby ID and send it to your friends. Then follow the "Join a game - Online game" steps below.
+Enter a name and click the color that you want to be. You will be given a lobby ID before you join, send this to your friends to let them join the game. (Note: you and your friends must select the same region from the dropdown. US East is the default. Also note that an empty game will automatically be closed after 30 seconds.)
 
 #### LAN game
 
@@ -26,7 +26,7 @@ The first step in joining a game is to give yourself a name. It will appear abov
 
 #### Online game
 
-If you have recieved a Lobby ID from a friend, you can go ahead and enter it into the text box. To join the game, just click the color that you want your player to be!
+If you have recieved a Lobby ID from a friend, you can go ahead and enter it into the text box. To join the game, just click the color that you want your player to be! Ensure that the region you have select is the same as the region that the game is hosted on.
 
 #### LAN game
 
@@ -39,8 +39,8 @@ If a LAN game is hosted on your network, it should automatically appear after a 
 - A/Left Arrow - Move left
 - D/Right Arrow - Move right
 - E - Pick up/drop entity
-- Move mouse - Aim
-- Left click - Throw nearest/held entity
+- Hold left click + Move mouse - Aim
+- Release left click - Throw held entity
 - Escape - Disconnect
 - Enter (On death screen) - Respawn
 - F11 - Fullscreen

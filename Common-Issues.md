@@ -20,7 +20,7 @@ Here you can find help for issues that are often encountered trying to play Thro
 
 #### Online Game
 
-- Ensure that you have a good internet connection. If not, you may experience lag and it may take a longer time to join the game.
+- Ensure that you have a good internet connection. If not, you may experience lag and it may take a longer time to join the game. If you get an error that says "Error connecting to server! (Is it still up?)", ensure that you have entered the correct Lobby ID. Also, if the game has been unoccupied for 30 seconds, it will automatically shut down. In this case, a new game must be started.
 
 #### LAN Game
 
